@@ -1,0 +1,27 @@
+[
+  {
+    "firstName": "Ahmed",
+    "lastName": "Benali",
+    "age": 20
+  },
+  {
+    "firstName": "Sofia",
+    "lastName": "Karim",
+    "age": 21
+  },
+  {
+    "firstName": "Youssef",
+    "lastName": "Brahimi",
+    "age": 22
+  },
+  {
+    "firstName": "Lina",
+    "lastName": "Mokhtar",
+    "age": 19
+  },
+  {
+    "firstName": "Rami",
+    "lastName": "Toumi",
+    "age": 23
+  }
+]
